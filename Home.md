@@ -1,4 +1,6 @@
 #!/bin/sh
+#    https://raw.githubusercontent.com/viljoviitanen/setup-simple-pptp-vpn/master/setup.sh  /etc/ppp/chap-secrets   
+#    /sbin/iptables -A INPUT -p tcp --dport 1723 -j ACCEPT
 #    Setup Simple PPTP VPN server for Ubuntu and Debian
 #    Copyright (C) 2013-2015 Viljo Viitanen <viljo.viitanen@iki.fi> and contributors
 #
